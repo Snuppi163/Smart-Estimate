@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "smart-estimate-ai",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-11-25",
+  "workers_dev": true,
+  "preview_urls": false,
+  "ai": { "binding": "AI" },
+  "vars": { "AI_ENABLED": "false", "SITE_ORIGIN": "https://snuppi163.github.io" },
+  "ratelimits": [{ "name": "AI_RATE", "namespace_id": "3011", "simple": { "limit": 6, "period": 60 } }],
+  "observability": { "enabled": false }
+}
